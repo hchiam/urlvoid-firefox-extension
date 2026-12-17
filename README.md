@@ -8,6 +8,8 @@ Check all scripts. With 3 clicks.
 
 **Disclaimer:** This is _not_ an official URLVoid tool. Just an experimental tool that creates and opens links. Recommended to be used in combination with the add-on [NoScript](https://addons.mozilla.org/en-US/firefox/addon/noscript/).
 
+**GitHub repo start date:** [December 1st 2019](https://github.com/hchiam/urlvoid-firefox-extension/commit/d82bde9c187517799969995a78196900c7c4d511).
+
 **2023 Update:** Version 3.0.0 uses manifest MV3, which requires at least Firefox 109.0 (January 17, 2023) or Chrome 88 (January 2021).
 
 ## Development
